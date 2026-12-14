@@ -1,0 +1,247 @@
+
+body {
+  font-family: "Bellefair", serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #FFFFFF;
+  color: #111111;
+  line-height: 1.6;
+  margin: 0;
+}
+ 
+img {
+  max-width: 100%;
+}
+ 
+a {
+  color: #8A6D3B;
+}
+ 
+a:focus {
+  outline: 3px solid #8A6D3B;
+  outline-offset: 2px;
+}
+ 
+h1, h2, h3, h4 {
+  font-weight: 400;
+}
+ 
+h1, h2 {
+  color: #111111;
+  text-transform: uppercase;
+}
+ 
+h1 {
+  background-color: #F7F3EC;
+  margin: 0;
+  padding: 20px;
+}
+ 
+section {
+  padding: 20px;
+}
+ 
+/* Skip link: hidden until a keyboard user tabs to it */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: #FFFFFF;
+  color: #111111;
+  padding: 10px 15px;
+}
+ 
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+}
+ 
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  color: #FFFFFF;
+  padding: 10px 20px;
+}
+ 
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ 
+nav a {
+  display: block;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease;
+}
+ 
+nav a:hover,
+nav a:focus {
+  background-color: #8A6D3B;
+}
+ 
+nav a:focus {
+  outline-color: #FFFFFF;
+}
+ 
+/* Flexbox layouts for the wireframes */
+.hero,
+.split {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+ 
+.hero-text,
+.split p {
+  flex: 1;
+}
+ 
+/* Divider line under the top banner and hero, like the wireframes */
+main > h1 {
+  border-bottom: 1px solid #111111;
+}
+ 
+.hero {
+  border-bottom: 1px solid #111111;
+}
+ 
+/* Heading sits over the image on the right-hand side */
+.heading-right {
+  margin-left: calc(50% + 10px);
+}
+ 
+figure {
+  flex: 1;
+  margin: 0;
+}
+ 
+figure img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.4s ease;
+}
+ 
+figure img:hover {
+  transform: scale(1.03);
+}
+ 
+figcaption {
+  font-size: 14px;
+  font-style: italic;
+  padding-top: 5px;
+}
+ 
+.facts {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ 
+.facts li {
+  flex: 1;
+  border: 1px solid #111111;
+  margin: 10px;
+  padding: 15px;
+}
+ 
+/* Dior vs. Chanel cards */
+.comparison {
+  display: flex;
+}
+ 
+.comparison article {
+  flex: 1;
+  border: 1px solid #111111;
+  margin: 10px;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+ 
+.comparison article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+ 
+.comparison img {
+  height: 300px;
+}
+ 
+article h3 {
+  text-transform: uppercase;
+  border-bottom: 1px solid #111111;
+  padding-bottom: 10px;
+}
+ 
+.verdict p {
+  background-color: #F7F3EC;
+  border: 1px solid #111111;
+  padding: 20px;
+}
+ 
+footer {
+  background-color: #111111;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 20px;
+}
+ 
+footer nav ul {
+  justify-content: center;
+}
+ 
+/* Learn something new: fade-in animation */
+main {
+  animation: fade-in 1s ease;
+}
+ 
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+ 
+/* Turn off motion for visitors who ask for less of it */
+@media (prefers-reduced-motion: reduce) {
+  main,
+  nav a,
+  figure img,
+  .comparison article {
+    animation: none;
+    transition: none;
+  }
+}
+ 
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+ 
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+ 
+  .hero,
+  .split,
+  .facts,
+  .comparison {
+    flex-direction: column;
+  }
+ 
+  .heading-right {
+    margin-left: 0;
+  }
+}
+ 
